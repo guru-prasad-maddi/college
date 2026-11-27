@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GURU ENGINEERING COLLEGE</title>
+    <style>
+        body{
+            font-family: arial,sans-serif;
+            background-color: lightgray;
+            margin: 0px;
+        }
+        header{
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+        .college-img{
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            outline: 3px solid blue;
+            outline-offset: 5px;
+            float: right;
+            margin: 15px;
+        }
+        section{
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border: 2px solid gray;
+        }
+        h2{
+            color: navy;
+            font-size: 2rem;
+        }
+        p{
+            font-size: 1em;
+            line-height: 1.5;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th,td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th{
+            background-color: navy;
+            color: white;
+        }
+        form{
+            background-color: lightblue;
+            padding: 20px;
+            border: 2px solid navy;
+        }
+        input,select{
+            padding: 8px;
+            margin: 5px;
+        }
+        .block{
+            display: inline;
+            background-color: lightgreen;
+        }
+        .inline{
+            display: inline;
+            background-color: yellow;
+        }
+        .inline-block{
+            display: inline-block;
+            background-color: orangered;
+            width: 120px;
+            height: 40px;
+        }
+        .hidden{
+            display: none;
+        }
+        .float-box{
+            float: left;
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            margin: 10px;
+        }
+        .clear-box{
+            clear: both;
+        }
+        footer{
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <h1>GURU ENGINEERING COLLEGE</h1>
+        <p>Knowledge is power</p>
+    </header>
+    <!--Navigation-->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">courses</a>
+        <a href="#students">Students</a>
+        <a href="#admission">Admission</a>
+    </nav>
+    <!--Main-->
+    <main>
+    <section id="home">
+        <h2>Welcome to our college</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLXlsbbrCcLG2BCoNUIiJ5NB2z4p6ntHjl5Ip_h2bZlsYRQkvdifc7LEmT&s=10"
+            alt="college Building" class="college-img" height="500px" width="500px">
+        <p>Welcme to Guru Engineering College.We Provide quality Education and Excellent facilities for
+            students</p>
+        <p>
+            our aim is <b>Education</b>,
+            <strong>Knowledge</strong> and
+            <i>Innovation</i>
+        </p>
+        <p>
+            &copy;2026 college website
+            &nbsp;&amp;All Rights Reserved.
+        </p>
+        <div class="clear-box"></div>
+    </section>
+    <!--Courses-->
+    <section id="courses">
+        <h2>Available Courses</h2>
+        <h3>Engineering Courses</h3>
+        <ul>
+            <li>CSE</li>
+            <li>ECE</li>
+            <li>EEE</li>
+            <li>ME</li>
+            <li>CIVIL</li>
+        </ul>
+        <h3>College Facilities</h3>
+        <ol>
+            <li>Computer Lab</li>
+            <li>Library</li>
+            <li>Sports</li>
+            <li>Hostel</li>
+        </ol>
+    </section>
+    <!--Multimedia-->
+    <section id="media">
+        <h2>College Multimedia</h2>
+        <h3>College Video</h3>
+        <video width="400" height="200" controls>
+            <source src="./WhatsApp Video 2026-11-27 at 10.41.56 PM.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!--Student Time table-->
+    <section id="students">
+        <h2>Student Information</h2>
+        <table>
+            <tr>
+                <th>Student_Id</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>Guru</td>
+                <td>EEE</td>
+                <td>76</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Harika</td>
+                <td>ECE</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>Ravi</td>
+                <td>CSE</td>
+                <td>99</td>
+            </tr>
+        </table>
+    </section>
+    <!--Admissin Form-->
+    <section id="admission">
+        <h2>Admission Enquiry Form</h2>
+        <form>
+            <label for="">Full Name:</label>
+            <input type="text" placeholder="Enter Your Name"><br><br>
+            <label for="">Email:</label>
+            <input type="email"><br><br>
+            <label for="">Password:</label>
+            <input type="password"><br><br>
+            <label for="">Gender:</label>
+            <input type="radio" name="gender">
+            <label for="">Male</label>
+            <input type="radio" name="gender">
+            <label for="">Female</label>
+            <input type="radio" name="gender">
+            <label for="">Others</label><br><br>
+            <label for="">select courses</label>
+            <select name="" id="courses">
+                <option value="">EEE</option>
+                <option value="">CSE</option>
+                <option value="">ECE</option>
+                <option value="">ME</option>
+                <option value="">CE</option>
+            </select><br><br>
+            <input type="submit" value="submit">
+            <input type="reset" value="Reset">
+        </form>
+    </section>
+    <!--Display Examples-->
+    <section>
+        <h2>Css Display Properties</h2>
+        <div class="block">Block Element</div>
+        <p>
+            <span class="inline">Inline element</span>
+        </p>
+        <div class="inline-block">Inline Block</div>
+        <p class="hidden">This element is hidden</p>
+    </section>
+    <!--Float Examples-->
+    <section>
+        <h2>Float and clear</h2>
+        <div class="float-box"></div>
+        <p>
+            This is an Example of css float property the text flows around the floating box
+        </p>
+        <div class="clear-box"></div>
+    </section>
+    </main>
+
+    <footer>
+        <p>Contact:Gurucollege@gmail.com</p>
+        <p>phone:9977665544</p>
+        <p>&copy;2026 Gurucollege</p>
+    </footer>
+</body>
+</html>
